@@ -5,7 +5,9 @@
 </p>
 
 ### 👨‍💻 About Me
-[cite_start]Junior Full Stack Developer passionate about the Laravel and React.js ecosystem. [cite_start]I focus on building robust APIs and smooth user interfaces[cite: 5].
+
+Junior Full Stack Developer passionate about the Laravel, React.js, Django, and MERN ecosystem.
+I focus on building robust APIs and smooth user interfaces.
 
 - [cite_start]📍 Based in: Oued Zem, Morocco[cite: 1].
 - 📧 Reach me at: [anwarelyoussfil1@gmail.com](mailto:anwarelyoussfil1@gmail.com).
